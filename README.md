@@ -16,6 +16,7 @@
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-a855f7?logo=windows&logoColor=white)
 ![Testes](https://img.shields.io/badge/Pester-15%20testes-ec4899)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-8b5cf6)
+![Status](https://img.shields.io/badge/status-v1.0%20est%C3%A1vel-4ade80)
 
 </div>
 
@@ -95,6 +96,17 @@ Invoke-ScriptAnalyzer .\HzzzzToolkit -Recurse             # 0 avisos
 ```
 
 O CI roda os testes e o analisador a cada push no **Windows** (PowerShell 7 e Windows PowerShell 5.1).
+
+## 📚 O que aprendi
+
+- **Funções avançadas de PowerShell** (`[CmdletBinding(SupportsShouldProcess)]`) para ter `-WhatIf` e `-Confirm` de graça.
+- **Diagnóstico em camadas** transformado em código: o mesmo raciocínio do atendimento N1, só que repetível.
+- **Testes com Pester** e **análise estática com PSScriptAnalyzer**, rodando no CI em Windows PowerShell 5.1 e PowerShell 7.
+- **Segurança em relatório HTML**: escapar o conteúdo para não executar nada vindo da máquina analisada.
+
+## 📌 Status
+
+✅ **v1.0.0 estável** (nov/2026), com CI verde. Próximas funções no roadmap abaixo.
 
 ## 🗺️ Roadmap
 - [ ] Verificação de Windows Update e drivers desatualizados
